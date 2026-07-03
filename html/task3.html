@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Bubbling Demo</title>
+    <style>
+      /* Set a simple page layout and font for the demo. */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+
+      /* Give each box a visible border, spacing, and pointer cursor. */
+      .box {
+        padding: 20px;
+        margin: 10px;
+        border: 2px solid #333;
+        cursor: pointer;
+      }
+
+      /* Give each nested level a different background color. */
+      .outer {
+        background: #f8d7da;
+      }
+      .middle {
+        background: #fff3cd;
+      }
+      .inner {
+        background: #d1ecf1;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Event Bubbling Demo</h1>
+
+    <div id="outer" class="box outer">
+      Outer
+      <div id="middle" class="box middle">
+        Middle
+        <div id="inner" class="box inner">Inner</div>
+      </div>
+    </div>
+
+    <button id="stopBtn">Stop Propagation</button>
+
+    <script src="/JavaScript/task3.js"></script>
+  </body>
+</html>

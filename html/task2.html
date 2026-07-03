@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Style tasks that have been marked as completed. */
+      .completed {
+        text-decoration: line-through;
+        color: gray;
+      }
+
+      /* Give the delete button a little space from the task text. */
+      .delete-btn {
+        margin-left: 10px;
+      }
+
+      /* Style the task list container so it is easy to see. */
+      #task-list {
+        cursor: pointer;
+        border-radius: 1px;
+        width: 20%;
+      }
+
+      /* Add spacing between each task item in the list. */
+      #task-list li {
+        margin-bottom: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>To-Do List</h1>
+    <label for="input">Task :</label>
+    <input type="text" id="input" placeholder="Enter a task" />
+    <button id="add">Add +</button>
+    <p id="task-count">Total tasks: 0</p>
+    <ol id="task-list"></ol>
+
+    <script src="/JavaScript/task2.js"></script>
+  </body>
+</html>
